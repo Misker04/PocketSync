@@ -1,0 +1,9 @@
+.pytest_cache/
+__pycache__/
+.venv/
+*.pyc
+*.db
+demo_data/
+demo_conflicts/
+config/peers.json
+reports/
